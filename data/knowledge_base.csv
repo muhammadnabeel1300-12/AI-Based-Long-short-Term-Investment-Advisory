@@ -1,0 +1,16 @@
+company,ticker,sector,start_date,end_date,n_days,avg_annual_growth,exp_annual_return,volatility,max_drawdown,momentum_1y,dividend_yield,stability_score,risk_score
+Lucky Cement Limited,LUCK,Cement,2017-11-14,2022-11-14,1237,-0.0109,0.0489,0.3466,-0.5709,-0.3633,0.018,23.54,72.72
+D.G. Khan Cement Company Limited,DGKC,Cement,2017-11-13,2022-11-11,1237,-0.1724,-0.0966,0.4311,-0.7534,-0.4035,0.025,14.07,93.34
+MCB Bank Limited,MCB,Banking,2017-11-14,2022-11-14,1237,-0.1066,-0.0836,0.2413,-0.5092,-0.2384,0.085,37.46,58.08
+Habib Bank Limited,HBL,Banking,2017-11-14,2022-11-14,1237,-0.1654,-0.1384,0.2913,-0.6921,-0.4421,0.06,25.72,75.27
+Meezan Bank Limited,MEBL,Banking,2017-11-14,2022-11-14,1224,0.1093,0.1518,0.309,-0.4759,-0.1993,0.055,34.59,62.63
+Engro Corporation Limited,ENGRO,Chemical,2017-11-14,2022-11-14,1237,-0.0244,0.0075,0.2539,-0.378,-0.1286,0.07,47.34,50.59
+Fauji Fertilizer Company Limited,FFC,Fertilizer,2017-11-14,2022-11-14,1237,0.0454,0.069,0.2218,-0.242,-0.0218,0.11,61.35,38.32
+Pakistan State Oil Company Limited,PSO,Oil & Gas Mktg,2017-11-17,2022-11-17,1237,-0.1534,-0.0995,0.3635,-0.6763,-0.1938,0.045,19.71,81.44
+Pakistan Petroleum Limited,PPL,Oil & Gas Exp,2017-11-17,2022-11-17,1237,-0.2195,-0.1921,0.3332,-0.771,-0.1959,0.05,22.23,84.73
+Mari Petroleum Company Limited,MARI,Oil & Gas Exp,2017-11-14,2022-11-14,1237,0.0162,0.054,0.2756,-0.4815,-0.002,0.03,36.91,59.66
+The Hub Power Company Limited,HUBC,Power,2017-11-14,2022-11-14,1237,-0.0809,-0.0342,0.3158,-0.4527,-0.0552,0.09,35.96,61.76
+Nestle Pakistan Limited,NESTLE,Food & Personal,2017-11-20,2022-11-16,861,-0.1753,-0.1256,0.3671,-0.5974,0.0146,0.03,19.62,76.54
+Nishat Mills Limited,NML,Textile,2017-11-16,2022-11-16,1237,-0.1603,-0.1142,0.3483,-0.6848,-0.2969,0.055,20.98,80.48
+Systems Limited,SYS,Technology,2017-11-27,2022-11-25,1230,0.4773,0.4956,0.4332,-0.6347,-0.3638,0.008,13.9,85.63
+Indus Motor Company Limited,INDU,Automobile,2017-11-14,2022-11-14,1236,-0.1252,-0.0933,0.2852,-0.6393,-0.2466,0.065,26.24,71.14
